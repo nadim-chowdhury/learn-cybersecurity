@@ -11,23 +11,24 @@
 
 ## 📚 কোর্স কারিকুলাম (Class List)
 
-| ক্লাস        | নাম                                     | বিষয়বস্তু                                         |
-| :----------- | :-------------------------------------- | :------------------------------------------------ |
-| **Class 01** | [Career Roadmap](v2/class-01.md)        | FAANG ও MNC-তে জবের রোডম্যাপ।                     |
-| **Class 02** | [Advanced Linux](v2/class-02.md)        | হ্যাকারদের জন্য অ্যাডভান্সড লিনাক্স মাস্টারক্লাস। |
-| **Class 03** | [Networking Deep Dive](v2/class-03.md)  | নেটওয়ার্কিং প্রোটোকল ও ট্রাফিক অ্যানালাইসিস।     |
-| **Class 04** | [Lab Setup](v2/class-04.md)             | প্রফেশনাল হ্যাকিং ল্যাব ইনফ্রাস্ট্রাকচার।         |
-| **Class 05** | [Python for Hackers](v2/class-05.md)    | সাইবার সিকিউরিটি অটোমেশনের জন্য পাইথন।            |
-| **Class 06** | [Modern Recon & OSINT](v2/class-06.md)  | আধুনিক ইনফরমেশন গ্যাদারিং টেকনিক।                 |
-| **Class 07** | [Web Pentesting](v2/class-07.md)        | OWASP Top 10 এবং আধুনিক ওয়েব অ্যাটাক।             |
-| **Class 08** | [Network Pentesting](v2/class-08.md)    | নেটওয়ার্ক পেনিট্রেশন টেস্টিং ও ডিফেন্স।          |
-| **Class 09** | [System Hacking](v2/class-09.md)        | সিস্টেম এক্সপ্লয়েটেশন ও প্রিভিলেজ এসকেলেশন।       |
-| **Class 10** | [Active Directory](v2/class-10.md)      | এন্টারপ্রাইজ নেটওয়ার্ক ও এডি হ্যাকিং।            |
-| **Class 11** | [Reverse Engineering](v2/class-11.md)   | রিভার্স ইঞ্জিনিয়ারিং ও বাইনারি অ্যানালাইসিস।     |
-| **Class 12** | [Red Teaming](v2/class-12.md)           | রেড টিম অপারেশন ও অ্যাডভারসারি সিমুলেশন।          |
-| **Class 13** | [Exploit Development](v2/class-13.md)   | বাফার ওভারফ্লো এবং মডার্ন এক্সপ্লয়েটেশন।          |
-| **Class 14** | [Digital Forensics](v2/class-14.md)     | ডিজিটাল ফরেনসিক ও ইনসিডেন্ট রেসপন্স।              |
-| **Class 15** | [Interview & Portfolio](v2/class-15.md) | ইন্টারভিউ প্রিপারেশন ও পোর্টফোলিও তৈরি।           |
+| ক্লাস        | নাম                                  | বিষয়বস্তু                                         |
+| :----------- | :----------------------------------- | :------------------------------------------------ |
+| **Class 01** | [Career Roadmap](class-01.md)        | FAANG ও MNC-তে জবের রোডম্যাপ।                     |
+| **Class 02** | [Advanced Linux](class-02.md)        | হ্যাকারদের জন্য অ্যাডভান্সড লিনাক্স মাস্টারক্লাস। |
+| **Class 03** | [Networking Deep Dive](class-03.md)  | নেটওয়ার্কিং প্রোটোকল ও ট্রাফিক অ্যানালাইসিস।     |
+| **Class 04** | [Lab Setup](class-04.md)             | প্রফেশনাল হ্যাকিং ল্যাব ইনফ্রাস্ট্রাকচার।         |
+| **Class 05** | [Python for Hackers](class-05.md)    | সাইবার সিকিউরিটি অটোমেশনের জন্য পাইথন।            |
+| **Class 06** | [Modern Recon & OSINT](class-06.md)  | আধুনিক ইনফরমেশন গ্যাদারিং টেকনিক।                 |
+| **Class 07** | [Web Pentesting](class-07.md)        | OWASP Top 10 এবং আধুনিক ওয়েব অ্যাটাক।             |
+| **Class 08** | [Network Pentesting](class-08.md)    | নেটওয়ার্ক পেনিট্রেশন টেস্টিং ও ডিফেন্স।          |
+| **Class 09** | [System Hacking](class-09.md)        | সিস্টেম এক্সপ্লয়েটেশন ও প্রিভিলেজ এসকেলেশন।       |
+| **Class 10** | [Active Directory](class-10.md)      | এন্টারপ্রাইজ নেটওয়ার্ক ও এডি হ্যাকিং।            |
+| **Class 11** | [Reverse Engineering](class-11.md)   | রিভার্স ইঞ্জিনিয়ারিং ও বাইনারি অ্যানালাইসিস।     |
+| **Class 12** | [Red Teaming](class-12.md)           | রেড টিম অপারেশন ও অ্যাডভারসারি সিমুলেশন।          |
+| **Class 13** | [Exploit Development](class-13.md)   | বাফার ওভারফ্লো এবং মডার্ন এক্সপ্লয়েটেশন।          |
+| **Class 14** | [Digital Forensics](class-14.md)     | ডিজিটাল ফরেনসিক ও ইনসিডেন্ট রেসপন্স।              |
+| **Class 15** | [Interview & Portfolio](class-15.md) | ইন্টারভিউ প্রিপারেশন ও পোর্টফোলিও তৈরি।           |
+| **Class 16** | [Advanced Mastery](class-16.md)      | জিরো-ডে রিসার্চ ও বিশ্বসেরা হওয়ার কৌশল।           |
 
 ---
 
